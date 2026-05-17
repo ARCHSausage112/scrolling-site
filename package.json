@@ -1,0 +1,29 @@
+{
+  "name": "scrolling-site",
+  "version": "1.0.0",
+  "description": "A modern 3D scrolling animation website built with Three.js, GSAP, and vanilla JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx live-server",
+    "dev": "npx live-server"
+  },
+  "keywords": [
+    "3d",
+    "animation",
+    "scrolling",
+    "threejs",
+    "gsap",
+    "website",
+    "interactive"
+  ],
+  "author": "ARCHSausage112",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ARCHSausage112/scrolling-site.git"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
